@@ -1,4 +1,5 @@
 # ☕ Starbucks Sales Analysis Dashboard | Power BI
+Interactive Starbucks sales, product and customer analytics dashboard using Power BI.
 
 An interactive **Starbucks Customer Ordering & Sales Analysis Dashboard** developed using Microsoft Power BI to analyze sales performance, product trends, customer behavior, and ordering patterns through interactive visualizations.
 
