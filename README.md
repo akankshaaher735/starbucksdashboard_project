@@ -59,27 +59,26 @@ The dashboard is divided into three interactive pages:
 
 ## 📸 Dashboard Preview
 
-**Sales Overview**--"Sales_Overview.png"
+### Sales Overview
+![Sales Overview dashboard](Sales_Overview.png)
 
-**Product Analysis**--"Product_Analysis.png"
+### Product Analysis
+![Product Analysis dashboard](Product_Analysis.png)
 
-**Customer Analysis**--"Customer_Analysis.png"
+### Customer Analysis
+![Customer Analysis dashboard](Customer_Analysis.png)
 
-## 📁 Project Structure
+## 📁 Repository Contents
 
 ```text
-Starbucks-Sales-Analysis/
-│
-├── Starbucks_Sales_Dashboard.pbix
-├── Dataset/
-│   └── dataset.csv
-├── Screenshots/
-│   ├── Sales_Overview.png
-│   ├── Product_Analysis.png
-│   └── Customer_Analysis.png
-│
+starbucksdashboard_project/
+├── Sales_Overview.png
+├── Product_Analysis.png
+├── Customer_Analysis.png
 └── README.md
 ```
+
+The repository currently contains dashboard screenshots and documentation. The editable Power BI report (.pbix) and dataset are not included.
 
 ## 📌 Conclusion
 
